@@ -1,0 +1,10 @@
+name: eskape_pipeline
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python>=3.7
+  - biopython
+  - blast
+  - primer3=2.6.1
