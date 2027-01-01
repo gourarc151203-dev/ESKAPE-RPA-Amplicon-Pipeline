@@ -2,10 +2,9 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25824839.svg)](https://doi.org/10.5281/zenodo.25824839)
 
-A config-driven pipeline that designs RPA primers across the core genome of an
-ESKAPE pathogen and keeps only amplicons that are specific to that pathogen.
-It was built for a multiplexed RPA diagnostic panel that detects ESKAPE pathogens
-from cell-free DNA in bloodstream infections.
+A config-driven pipeline for discovering genes that are unique to each ESKAPE pathogen and turning them into RPA primer targets. It is aimed at detecting pathogen cell-free DNA (cfDNA) in bloodstream infections, with the potential to identify the causative organism directly from blood. Candidate genes are filtered by sequential BLAST searches against related species, bloodstream pathogens and the human genome. The unique gene sets were checked for novelty against the published literature, and the candidate genes were highly specific to each pathogen.
+
+Primer lengths (27 to 35 nt) follow standard RPA design conventions, and final candidates are intended for wet lab validation.
 
 Target pathogens: Enterococcus faecium, Staphylococcus aureus, Klebsiella pneumoniae,
 Acinetobacter baumannii, Pseudomonas aeruginosa and Enterobacter spp.
