@@ -18,3 +18,11 @@ organisms that cause bloodstream infections, or the human host.
 ```bash
 makeblastdb -in BSI_combined.fna -dbtype nucl -out BSI_blast_db
 ```
+
+## Download
+The prebuilt database is archived on Zenodo as `BSI_blast_db.tar.gz`
+(BLAST+ 2.16.0): https://doi.org/10.5281/zenodo.25824839
+
+    tar -xzf BSI_blast_db.tar.gz
+
+Use the path to the extracted `BSI_blast_db` as `bsi_db` in the config file.

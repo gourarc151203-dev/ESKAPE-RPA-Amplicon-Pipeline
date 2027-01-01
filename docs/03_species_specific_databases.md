@@ -22,3 +22,12 @@ makeblastdb -in Klebsiella_species_combined.fna -dbtype nucl -out Klebsiella_spp
 
 Databases produced: Enterococcus, Staphylococcus, Klebsiella, Acinetobacter,
 Pseudomonas and Enterobacter.
+
+## Download
+The six prebuilt databases are archived on Zenodo as
+`species_specific_blast_dbs.tar.gz` (BLAST+ 2.16.0):
+https://doi.org/10.5281/zenodo.25824839
+
+    tar -xzf species_specific_blast_dbs.tar.gz
+
+Use the paths to the extracted databases as `spp_db` and `other_spp_dbs` in the config file.

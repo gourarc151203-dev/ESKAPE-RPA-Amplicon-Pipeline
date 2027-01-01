@@ -19,3 +19,7 @@ nucleotide sequence of every core gene, one record per gene.
 One FASTA per pathogen: Enterococcus faecium, Staphylococcus aureus,
 Klebsiella pneumoniae, Acinetobacter baumannii, Pseudomonas aeruginosa and
 Enterobacter spp. This file is the `core_genome` entry in the config file.
+
+## Download
+The core genome FASTA files are archived on Zenodo as `core_genome_sequences.tar.gz`:
+https://doi.org/10.5281/zenodo.25824839

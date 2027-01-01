@@ -1,5 +1,7 @@
 # ESKAPE RPA Amplicon Pipeline
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25824839.svg)](https://doi.org/10.5281/zenodo.25824839)
+
 A config-driven pipeline that designs RPA primers across the core genome of an
 ESKAPE pathogen and keeps only amplicons that are specific to that pathogen.
 It was built for a multiplexed RPA diagnostic panel that detects ESKAPE pathogens
@@ -73,6 +75,21 @@ Monitor a running job:
 - `stage4_spp_survivors.csv`
 - `stage5_final.csv` (final specific amplicons)
 - `checkpoint.json`
+
+## Data
+
+The BLAST databases and core genome sequences used by the pipeline are archived on
+Zenodo: https://doi.org/10.5281/zenodo.25824839
+
+Download the archives and `checksums_sha256.txt` into one folder, then verify and extract:
+
+    sha256sum -c checksums_sha256.txt
+    tar -xzf BSI_blast_db.tar.gz
+    tar -xzf species_specific_blast_dbs.tar.gz
+    tar -xzf core_genome_sequences.tar.gz
+
+Keep the databases on a Linux filesystem and point the config file to them.
+Databases were built and tested with BLAST+ 2.16.0.
 
 ## Documentation
 
