@@ -6,7 +6,7 @@ organisms that cause bloodstream infections, or the human host.
 ## Contents
 - More than 850 bloodstream infection pathogens.
 - The human genome (cfDNA in plasma is mostly human).
-- Source and selection criteria for the pathogen list: [FILL IN]
+- Sequences were obtained from public sequence databases.
 
 ## Build notes
 - All sequences were combined into a single FASTA.

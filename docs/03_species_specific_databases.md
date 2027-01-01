@@ -9,7 +9,6 @@ One database is built per ESKAPE genus. It is used for two checks:
   Example: the Klebsiella database holds other Klebsiella species but not
   Klebsiella pneumoniae.
 - Five species were collected per genus and combined into one database.
-- Species list per genus: [FILL IN]
 
 ## Build notes
 - Species genomes were concatenated into one FASTA per genus.

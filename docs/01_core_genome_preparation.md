@@ -4,15 +4,20 @@ The pipeline needs one core genome FASTA per target pathogen. Each file holds th
 nucleotide sequence of every core gene, one record per gene.
 
 ## Source genomes
-- Clinically acquired genomes were collected from five NCBI BioProjects per pathogen.
-- BioProject accessions: [FILL IN]
-- Number of genomes per pathogen: [FILL IN]
+- Clinically acquired genomes were collected from five NCBI BioProjects.
+- Genomes per pathogen (Roary input):
+  - Acinetobacter baumannii: 109
+  - Enterobacter spp.: 50
+  - Enterococcus faecium: 21
+  - Klebsiella pneumoniae: 23
+  - Pseudomonas aeruginosa: 93
+  - Staphylococcus aureus: 66
 
 ## Annotation and core gene calling
 1. Each genome was annotated with Prokka.
 2. The annotated genomes were passed to Roary to identify the core genome.
-3. Roary core gene threshold used: [FILL IN, for example 99%]
-4. The core gene nucleotide sequences were written to one FASTA per pathogen, named
+3. Core genes were defined as genes present in at least 95% of the genomes.
+4. The core gene nucleotide sequences used as pipeline input were extracted into one FASTA per pathogen, named
    `<Pathogen>_core_genome_sequences.fna`.
 
 ## Output used by the pipeline
